@@ -3,7 +3,7 @@
 
 <div align="center">
 
-<samp>「 MSc Informatics Engineering · University of Aveiro 🇵🇹 」</samp>
+<samp>「 MSc Informatics Engineering · University of Aveiro <picture><img src="https://flagcdn.com/w20/pt.png" width="18" align="absmiddle" alt="Portugal" /></picture> 」</samp>
 
 <br/>
 
